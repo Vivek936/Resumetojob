@@ -51,7 +51,7 @@
 * Responsive modern UI
 
 ### Project Folder Structure
-
+```text
 resume-review-ai/
 |
 +-- backend/
@@ -109,9 +109,8 @@ resume-review-ai/
     +-- package.json               # Frontend dependencies
     +-- tailwind.config.js         # TailwindCSS configuration
 
-
+```
 ---
-
 
 ## Created By
 
