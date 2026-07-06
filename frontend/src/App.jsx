@@ -5,9 +5,6 @@ import Dashboard from "./pages/Dashboard";
 import UploadResume from "./pages/UploadResume";
 import History from "./pages/History";
 import Hero from "./pages/Hero";
-import Home from "./pages/Home";
-import About from "./pages/About";
-
 
 function App() {
   return (
@@ -19,8 +16,9 @@ function App() {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/upload" element={<UploadResume />} />
         <Route path="/history" element={<History />} />
-        <Route path="/home" element={<Home />} />
-        <Route path="/about" element={<About />} />
+        
+        <Route path="/home" element={<Hero />} />
+        <Route path="/about" element={<Hero />} />
       </Routes>
     </BrowserRouter>
   );

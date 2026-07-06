@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-gray-800 text-white">
 
-      {/* Navbar */}
+      
       <nav className="flex justify-between items-center px-10 py-5">
         <h1 className="text-2xl font-bold text-purple-400">ResumeAI</h1>
         <div className="space-x-6">
@@ -17,7 +17,7 @@ export default function Home() {
         </div>
       </nav>
 
-      {/* Hero Section */}
+      
       <div className="flex flex-col items-center justify-center text-center mt-20 px-4">
         <h1 className="text-5xl md:text-6xl font-bold leading-tight">
           Analyze. Improve. <span className="text-purple-400">Get Hired.</span>
@@ -38,7 +38,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Features Section */}
+      
       <div className="mt-24 px-10 grid md:grid-cols-3 gap-8">
 
         <div className="bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
@@ -64,7 +64,7 @@ export default function Home() {
 
       </div>
 
-      {/* Footer */}
+      
       <div className="text-center mt-20 pb-10 text-gray-500">
         © 2026 ResumeAI. All rights reserved. created by Vivek-Kumar
       </div>

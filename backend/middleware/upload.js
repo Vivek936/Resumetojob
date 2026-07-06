@@ -1,12 +1,12 @@
 const multer = require("multer");
 
-// 👉 MEMORY STORAGE (production safe)
+
 const storage = multer.memoryStorage();
 
 const upload = multer({
   storage: storage,
   limits: {
-    fileSize: 5 * 1024 * 1024 // 5MB limit (optional but good)
+    fileSize: 5 * 1024 * 1024 
   },
 });
 

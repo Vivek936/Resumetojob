@@ -13,7 +13,7 @@ export default function About() {
         their resumes with real-time feedback, ATS scoring, and smart suggestions.
       </p>
 
-      {/* Sections */}
+      
       <div className="mt-16 grid md:grid-cols-2 gap-10">
 
         <div className="bg-gray-800 p-6 rounded-2xl shadow-lg">
@@ -34,7 +34,7 @@ export default function About() {
 
       </div>
 
-      {/* Extra Section */}
+      
       <div className="mt-20 text-center">
         <h2 className="text-3xl font-bold text-purple-400">
           Why Choose Us?
